@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block body %}
+<h2>Security Log Report</h2>
+<table border="1" cellpadding="6">
+<tr><th>Time</th><th>Event</th><th>Data</th></tr>
+{% for row in logs %}
+<tr><td>{{row.time}}</td><td>{{row.event}}</td><td>{{row.data}}</td></tr>
+{% endfor %}
+</table>
+{% endblock %}
